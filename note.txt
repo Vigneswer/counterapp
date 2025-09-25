@@ -1,0 +1,704 @@
+                                -----------------------------
+                                        MEARN Stack
+                                ----------------------------
+
+----------------------------------------------
+   HTML - Hyper text markup Language
+----------------------------------------------     
+
+1. Markup language:  Rules to define a document should contain
+2. HTML: Used  to display contents in Webpage
+3.  HTML document  consist of html elemets
+    - HTML elements:  <starting-tag> content </closing tag>
+    - Tags: <...>
+4. HTML structure
+    <html>
+        <head>
+            <title> webpage title </title>
+        </head>
+        <body>
+            Contents to be displayed in webpage
+        </body>
+    </html>
+5. HTML latest version: HTML 5
+6. Basic Tags of HTML: used to display contents in webpage
+    - Heading Tag:  h1 - h6 tags
+    - Paragraph tag : p tag
+    - Text Formatting tags:
+        - b tag - bold
+        - i tag, em tag - italics
+        - highlight - mark tag
+        - strikout content - s tag
+        - superlative content - sup tag
+        - Subscript content - sub tag
+    - Links: anchor / a tag
+        - href: hyperReference Text ()
+    - List:
+        - Ordered List : ol tag , li tag
+        - Unordered List : ul tag , li tag
+        - Description List: dl tag, dt tag, dd tag
+    - Table: 
+        - table tag, thead tag, tbody tag, tr tag, td tag,  th tag
+    - Image  - img tag
+    - Container tags:
+        - div tag
+        - article tag
+        - section tag
+    - Video - video
+    - Embedding data from another site: iframe tag
+    - User input :
+        - form tag
+        - user Inputs: input tag
+7. Tags can be classified into 2 according to the display value in the browser
+    - Block Elements : h1-h6 tags, p tag
+    - Inline Elements : a tag, img tag
+8. Semantic Tags:  describes its meaning, to both developer and browser
+    - header tag
+    - nav tag
+    - section tag
+    - article tag
+    - aside tag
+    - footer tag
+
+
+
+----------------------------------------------
+   CSS - Cascading Style sheet
+----------------------------------------------   
+
+1. Used to give style to HTML Elements
+2. Ways to apply CSS to HTML Elements
+    - Inline Css :  using style attribute
+        - syntax: style="property:value"
+    - Internal CSS : using Style tag
+        - Syntax: <style>
+                    selectors{
+                        property:value;
+                    }
+                  </style>
+    - External CSS :  use external css File, we have to link  css file to HTML file
+        - syntax:  selectors{
+                        property:value;
+                    }
+3. Selectors: 
+    - Tag name
+    - id - #
+    - class - .
+    - Universal selector - *
+    - CSS combinators:
+            - Grouping Selector:  comma
+            - Decendant Selector : using space 
+            - Child selector : using >
+            - Sibling Selector : using ~
+            - Immediate Sibling Selector : using +
+    - CSS Properties:
+        - Float 
+        - position - static
+                   - fixed
+                   - relative 
+                   - absolute
+                   - sticky
+        - z-index: 
+        - FlexBox used to arrange the HTML elements in rows and columns
+             - Flex container: parent tag which hold elements that to be arranged as row/column., apply the flex property  to the parent tag.
+             - flext-direction
+             -justify-content
+             - align-items
+             - flex-wrap
+        - Pseudo class: A pseudo-class is used to define a special state of an element.
+            - selector:pseudo-class {
+                            property: value;
+                            }
+        - Grid: used to display html elements in rows/columns, where user can fix the column widthe
+            - Grid Container : display Grid
+                    -  grid-template-columns/rows : used to set width of column/rows
+                    -  gap: used to give space between columns or row
+                - grid item
+        - linear gradient: is used to set combination of colors as background
+          - syntax: background-image: linear-gradient(direction, color-stop1, color-stop2, ...);
+        - Animation in css : animation property, to define 
+          - animation : animationname duration in sec
+          - @keyframe animationname {
+            define animation
+            }
+          - Animation Libraries:
+            - animate : https://animate.style/
+            - AOS libraries : https://michalsnik.github.io/aos/
+            - locomotive scroll: 
+4. Webhosting :  web server
+    - Netlify
+    - Github pages
+    - Vercel
+
+5.Mediaqueries : used to design responsive websites
+	screen breakpoints: 
+		-480 pxx:small ,sm
+		-760px: medium ,md
+		992px: large,lg
+		1200px :xlarge
+
+
+----------------------------------------------
+       BOOTSTRAP -CSS Framework
+----------------------------------------------   
+1.used to build fast ,responsive sites
+2.predefined class,common bootstrp classes
+    -container,container-fluid
+    -border
+    -colors: sucess,danger,warning,primary,info,dark,light,secondary(if we need another color use css)
+    -margin : m/mt/mb/ms/me -1/2/3/4/5
+    -padding :p/pt/pb/ps/pe -1/2/3/4/5
+    -bg-color:background color
+    -text-center:align center
+    -img-fluid:to wrap image in parent tag
+    -w-25/50/75/100 :width
+    -fs-1/2/3/4/5 font size
+    -btn :for button
+    -d-flex: display flex
+    -form-control : input tag style
+    -grid:
+        -row :maimum divide a row into 12 parts(columns)
+        -col :
+    -carousal:slidinging images
+
+
+
+----------------------------------------------
+       JAVASCRIPT :
+----------------------------------------------   
+1.NODEJS: its a collection of javascript methods and an enivorment to run javascript code
+2.basic of JS: ECMAScript 6
+    -display Content :console.log(content) method
+    -Data types in JS:
+        -number
+        -string : content inside single or double quotes
+        -undefined
+        -boolean
+    -joining different types of data in JS
+        -commands
+        -concantination : using + sign which will convert all contents in the string(change both datatypes to string)
+    -variables : used to store datas
+    -identifiers: set of rules which define what name should assign to a variables
+    -Creation of a variables: 3 different Ways
+        -using var keyword :
+            -syntax:
+                var variableNames(camel case variable)/ var variable_name
+                using const keyword : const variableName = value
+                using let keyword:Variables declared inside in a block cannot be accessed from outside the block:
+        -hoisting-moving a variable declaration to  the top of the code
+            
+
+
+
+3.to run the code :
+    use command prompt in terminal
+        -node file_name.js
+        
+
+
+
+
+
+operators in js
+    assignment operators:=
+    arithematic operators:+ - * /  ** %
+    relational operators :== === != <= >= < > return boolena values
+    logical operators:&& || ! return boolean values
+short hand operators:+= -+ *=
+
+truthy operator 
+
+
+decision makung/conditional statement
+
+return statement used to return the execution from definition to function call along with value from its definition return must define at the end of the function definition
+
+
+
+array methords
+    push
+    unshift : insert value to the begining
+    pop
+    shift :remove from first
+
+array looping-
+normal foor loop
+for -of loop 
+for -in  opp loop
+
+-Operators in JS 
+    -Assignment Operators : =
+    -Arithmetic Operators : +  -  *  /  %  **
+    -RELATIONAL Operators : > >= < <= == === != return boolean
+    -Logical operators : &&  ||  !   return boolean
+    -Increment/DECREMENT operators : ++a   a++ /  --a a--
+    -ShortHand operators : += -= &=
+    -ternary operators : condition ? statement
+    -truthy Operator :condition && statement     /when condition is true
+    -spread operator ... used to combinne 2 operators
+    -rest operator ... used for polymorphism
+
+-Decision making /conditional statement
+    -if statement : syntax
+                    if(condition){
+                        when condition satisfies what to execute
+                    }
+    -if-else statement
+    -else-if ladder
+    -switch statement :
+                       switch(condition){
+                        case1:
+                       }
+
+-Looping statements :   used to repeat same task multiple times
+       -while loop :
+                    syntax:
+                     1.initialize a variable
+                     2.while(condition using variable){
+                        statementto execute when condition true
+                    3.  change the value of the variable used in the condition
+                     }
+        -for loop :
+                    syntax:
+                      for(initialize a variable;condition using variable;change value of variable){
+                        statement to execute when condition true
+                      }
+                      -break statement : used to break from a loop
+                      -continue : to skip some value
+        -nested loop : loop inside another loop
+                     -outerloop{
+                        innerloop{
+                            innerloop execution complete first=l-
+                        }
+                     }
+-Functions : used to perform a specific task | normal functions are hoisted
+                -function definition part
+                   syntax
+                      function function-name(arg1,arg2,.....){
+                        function body where we define task to be perform using arguments given to the function.
+                      }
+                -Function call : call used to execute function in js
+                   syntax:function-name(para1,para2,.......)
+                -types of function:
+                      -Predefined functions : eg:Number(),console.log().....
+                      -Arrow Functions : used as the alternative for a normal function definition
+                                  syntax:    var/let/const function-name=(arg1,arg2,.........)=>{
+                                                   define function body for a task
+                                                }
+                     -Callback Function : A function definition inside another function call.
+                       syntax : 
+                    -Anonymous /nameless functions : are self executing functions(funciton inside callback function)
+                    -Recursive functions/Repeating function:
+                    -Nested function : defining a function inside another function definition
+                           /CLOSURE PROPERTY : in nested functions child function can access variables of parent funciton
+-Array : used to store multiple values in a single variable
+    -Array Methods:
+          -push(value):insert value to an array at end
+          -unshift(value):insert value to an an array at beginning
+          -pop():remove value at the end of an array
+          -shift:remove value at the beginning
+          -sort (compare function)
+          -forEach loop : it is an alternative for for-of-loop
+          -filter(callbackfn): create a  array with values satisfing condition appllied in the existing array.
+          -find(callbackfn) : return a value which satisfies conditions applied in the existing array
+          -map(callbackfn) : return new arrays with values after applying a mapping function to the existing Array
+          -reduce(callbackfn) : return either highest /lowest/total of an existing array values after applying reduce funciton 
+          -reduceRight(callback):return eithrt first heightes /lowest of an existing array values after applaying a esuce function.
+          -some(callback):return a boolean based on condition on an exisiting array
+          -every(callback):return a boolean value which is based on condition in an existing array ,it returns if all items satisfiying the condition
+          -flat(depth): that will return a new array with reduced dimenstion of an existing array to its depth value(if depth is "infinity" the that will give a one dimenetional array)
+          -Includes(array-item):Return a boolean based on array value present in the array or not
+          -IndexOf(array-item):return the index of the array item otherwise return -1
+          -splice(index,deleteCount): return a new array with removed items it vhsnges the existing array by removing item from it
+          -reverse() :return new array with reverse an existing array
+          -concat(item): return new array to join item with an existing array
+          -join(seperator): used to return string of array  seperated byseperator 
+
+Method	        Purpose		                            Returns
+forEach		     Runs function for each item		     undefined
+filter		     Filters based on condition		     New array
+find		     Finds first match		             First value / undefined
+map		     Transforms each item		                 New array
+reduce		     Reduces to single value (accumulator)		     Single value
+some		     Checks if any match		               true/false
+every		     Checks if all match		             true/false
+
+
+-string Methords:
+-Object: used to store data as key-value pair,{key1:value,....}
+    -to access values stored in an Object   
+        -bracket notation-name["key"]
+        -dot notation -name.key
+    -to check wheather a key is preent in an object or  not
+        -use "in" operatior,return a boolean: syntax :   
+            "key" in Object_name
+        -hasOwnProperty() object method returns boolean:
+            object_name.hasOwnProperty("key");
+    - to insert value in an existing object
+        -using Asign Operator: 
+            syntax: object_name["key"]=value;
+        -using dot operator:
+            syntax : object_name.key=value;
+        -using assign Method:
+            syntax : Object.assign(destination,source)
+        -to update  an object use assignment operators:
+            syntax : object_name["key"]="updated key"
+        -object.keys(object-name): return an array of all keys stored in an object
+        -object.values(object-name): return an array of all the values in an object
+        -object.entries(object-name): to convert object to an array
+        -delete keyword to remove key from object
+        -Destructuring of an object: use values of an objecy without using bracket / dot notation(v.important)
+            -syntax 
+                -const {key1,key2,key.....}=object-name//always using const
+-Exception /run time eoor handling in js : use try catch block
+-oops object oriented programming
+    -basic concepts:
+        -class: blueprint of object ,can have property and functions use keyword class.
+        -function inside a class is known as methord.
+        -predefinded methord in class is constructor is initializing class roperties
+        -object : real world entity,this is used to access the class properties/functions outsidee a class.to crete object:"new className()"
+        first execution in class is constructor
+        -reference: "this" keyword used to link properties or functions with its own class
+    -features of oops
+        inheritance
+        polymorphism
+        abstration
+        encapsulation
+
+
+
+
+----------------------------------------------
+       JAVASCRIPT : Front End
+----------------------------------------------  
+
+1.used to provide behaviour to html elements
+2.applying js in html elements  
+    -internsl JS : JS code in script tag within html doc
+    -external JS : link an external js file using script tag
+3.DOM (Document Object Model) :Tree Structure using object corresponding to a webpage
+4. DOM methods:
+    -using tags: document.getElementByTagName("tag")
+    -using Id:document.getElementById("id") / Id
+    -using class : document.getElementByClassName("class") 
+    -using queryselector : document.querySelector("tag/#id/.class") .while using queryselector it can only access first element.
+    -using querySelectorAll:document.querySelectorAll("tag/#id/.class) for all data
+5.Events : Triggered by user action,events occur in html element.
+    - Mouse related events : scroll, click, drag,drop.....
+    -keyboard events : key down,key up,....
+    -touch related evvents
+6.handling eEvents in html: event-function-call() inside the html element,behavior change must define as a function in js
+7. access / update content in htmlelement in js
+    -innerHtml / inner text property.
+
+8.to navigate to differet pages: windows.location=""
+9.permanent data storage in browser
+    data will be stored as key value pairs.
+         to convert to string :JSON.stringify(value)
+         to make to normal type JSON.parse(value)
+
+        -local storage:
+            -setItem(key,value) : used to store data 
+            -getItem(key):
+            -removeItem(key): used to delete a value from storage
+            -clear(): used to clerar data
+
+10.working browser js runtime enviornmrnt
+    -javascript engines : handles js exection ,convert js code to code understandable by browser engines
+        -Call Stack : used to keep track of currently executing functions, make sure each one finishes before moving to nxt.only one call stack in js engine thats why i is know as single  threaded programming language.
+        -can handle 2 types of functions
+            -synchronous functions :predefined functions( functions executes without a delay)
+            -asynchronous functions :functions with delay
+                -Call back functions : task queue(Macro task queue)-like setTimeOut/user Events(click/drag...)
+                -web apis : stored in (Microtask queue) ,which is a priority queue
+        -Event  loop : mamnages the flow of the code ,ensuring asynchronous operation and user interation run smoothly
+        -Heap : storage for variables and objects in JS
+11. asynchronous function handling in js 
+    -Call back functions... : nested of call back will lead to call back hell.that means js wont give any response for this kind of call....
+    -promise: used to resolve asynchronous function it will defenitily gives you a response
+        - promise ca resolve in 2 types:
+            -resolved state: if asynchronous function call return a response then that state of promise  is known as resolved state. to get the response we have to use  "then" methord
+            -reject state : if asychronous function call return nothing after making the call that state is kneow as rejsct state. to get response we have to use "CATCH" methord
+12.API (application  programming innterface): used to communicate betweeen application using internet
+    -types of apis:baseed od diff communictaion
+        -REST API /SOAP : client server communication
+        -SOCKET communication :web chatting application.
+        -GRAPHQL:
+    api testing tools:
+        -postman:
+        -thunder cient: vs code extension
+13.URL(uniform resoure locator ):
+    eg:https://chatgpt.com/c/68a21b00-c7fc-832d-916d-0ab68f81ffe0
+    -Base url :https://chatgpt.com
+    -URI : c
+    -path parameters: numbers assosiated with url 68a21b00-c7fc-832d-916d-0ab68f81ffe0
+    eg:https://www.google.com/search?q=porshe&rlz=1C1O
+    -Query parameter -that are value after a question mark  in url 
+14.HTTP(hyper text trasfer protocol): whhich is uswd to allow application to make request via internet(set of rules)
+    HTTP  request : client to server
+        -2 parts :
+            -header part :keep the  secrete data 
+            -body part : used to hold data (binary data /json/xml....) to be trasfered from client tp server
+    HTPP response : server to client
+        -1XX informational
+        -2XX -success
+        -3XX - Redirection
+        -4XX client error
+        -5XX -server Error
+    https more sequre
+    HTTP methods    
+        -GET : read/ get data from application
+        -POST : create /store data 
+        -PUT : update data completly
+        -PATCH :update thedata partially
+        -DELETE : remove the data
+15. JSON (javascript object notation): is data format used to store data trasfer from one appplication to another using internet
+    -data stored as key- value pairs,here key must be always a "string"
+    eq: "username" : "max" ,"no" : 2
+16. API calls in JS: 
+    AJAX(Asynchronous JavaScript and XML)-methords to make api cals using JS
+        -type of api calling methords
+            1-API CAllinng using -XMLhttprequest (XHR)
+                -XMLHttpRequest class has predefined function and properties to make sending requrest and response b/w applicaton in internet
+                    -Object of XMLHttpRequest used to intereact with server application
+                    -XMLHttpRequest class properties:
+                        -readyState :return a umber which indicates state of a request if ready state == 4 then request receives the response.
+                        -responseText : which will return a string that contain the response to the  request as text
+                        -status : which will retiurn the response status code of the request
+                    - XMLHttpRequest CLass Methods :
+                        -open(): used to initiate a request
+                        -send(): used to send the request
+                    -Events : 
+                        -onreadystatechange : event to occur whenever ready state changes
+                    -steps to make API calls
+                        -create an object for XMLHttpRequest class
+                        -initialize the request using open()
+                        -send request
+            2-API calling usig fetch
+                -fetch() function returns a promise ,the resolved response will get fri=om then methord and reject response will get from catch method of promise
+                    -async -await Keywords : To make promise Much more easier to avoid call back from ptomise,is a function is asynchronous then only we can use await inside the function.
+                        -Async  keyword :makes function returns a promise
+                        -Await keywords : make function waits for the promise
+        
+        For fake api : json placeholder,dummy json,fake store api
+17. javascript modules: tihs u=is used to trasfer data from one js file to another.which is using import and export statements 
+        -export statemnets : can be 2 types 
+            -using export  default keyword:  th9is keyword must be at the end of that file
+            -using export keyword: used to export multiple data from a single js file.
+        -import statement: that is used to use exported data from another js file.
+            -2 types:
+                -import with curly braces: if the data exported sing export keyword
+                -import without curly braces:if data exported using export default keyword
+
+
+
+------------------------------------------------------------
+       REACT : Advanced Front End Application Library
+------------------------------------------------------------  
+port(5173)
+1.BAsic React :
+    -react app is  collection of libraries
+    -react app is consists of diff types of components which are used to display contents in browser,
+        in react app, all the components are arranged in a tree structure,tree structure has a single parent/root node,which is by default known as app componenet. components are reusable
+    -pure JS functions are used to build components. it returns how to display content in browser .pure functions are ccapable of doing only one task with the help of its arguments .functins without side effects
+    -declarative approach
+    -virtual DOM : light weight representaion of real DOM(important features)
+        -rendering and re-rendering in dom
+    -babel Library: used to display contents in browser.java script compiler
+    -JSX(Java script XML): JS extenstion for writting html code in JAVASCRIPT,used to display content in browser.
+        -JSX element : eg : const heading =<h1> Headng </h1>
+        -Rules for Using JSX    
+            -Every JSX elemet must be inside a single tag.
+                parent tag can be container tag(div,sectin...) or react fragments(<>...</>): (tag without name )
+            -In JXS we use camelCase to wirte contents  : eg fontSize,fontWeight  (not for all contents..)
+            -Every JSX code has a closing tag. if a tag has content....
+                <startingtag>.....</endingtag>, if a tag has no content...
+                <startingtag></endingtag> , <startingtag/>
+            -Instead of Attribute class :  we have to use class name in JSX
+            -Instead of attribute "for"cuse "htmlFor" in JXS
+            - In JXS we can directly pass js code insdie curly bracket. eg:{js code}
+2.React App Creation 
+    - CRA (using create-react-app command) : npx create-react-app my-app
+
+    -vite :  tool for building web applicatiom
+        -installing vite globally : npm i -g create-vite
+        -React app creation using vite : npm create vite@latest reactAppname-- --template react
+        -to open in new tab freely without coping the link:
+            -package .jjson >> script>> dev>> add  --open
+        -to generate build folder to deploy react app using netlify:npm run build
+3. File and Folder structur of React app using vite
+    - package.json : npm configuration file (node package manager)
+    -package-lock.json :used to hld the dependant package of the pojevct(version lock)
+    -eslint.config.js: js configuration file
+    -.gitignore file: used to hold and folder to be ignored while adding to git
+    -node_module  folder: used to store dependent package oof project .we cam generate this with help of commmond..npm install.
+    -publiic folder:used to hold data that can access by any part of the project
+    -index.html : entry point of react application.
+    -src folder:
+        main.jsx file : define the logic of render(displaying in browser) reacat app in html elemet with id root
+            -createRoot(): create a root to display react component  inside browser dom node
+        -index.css : usd to  define style for all components  in react app.
+        -css file
+        -app.jsx
+        -assets folder: use dto old media data
+4.Components: used to display content in browser. too create a compoent cerate a js/jsx file with file name start with capital letters
+    -create react components in 2 types:
+        -function based components: used js pure functions to build components ,function name must be similar to file name,function must return jsx code
+        -class based component /state ful component (rcc using for stryycture loading) use classs to create components class inherit react component class .render methird in class used to return jsx 
+            - to create state: is has to call super methord in  ite constructor to get its features .state is an obet were we can store value as keyvalue pair to update the sttate use a predifined method setstate( ) pass it argument as updated value of state
+    -life cycle method of react component
+        -mounting phase : putting jsx to dom
+            -constructor mmethof
+            -getDerivedStateFromProps()
+            -render()
+            -componentDidMount()
+        -Updating Phase: when component get updated
+            -getDerivedStateFromProps()
+            -shouldCompponentUpdate()
+            -render()
+            -getSnapshotBeforeUpdate()
+            -componentDidUpdate()
+        -UnmountingPhase : removing component from dom
+            -componentWillUnmount()
+    -difference bw class based vs functional components
+        class based using class to create ,render method   must return jsx mstatefull component ,hooks are not used,need constructors  to innitiinalise,life cycle method are available
+        functional based   using js pure function and return jsxx,  stateless component , hooks are used  ,no nee dof constructors   ,life cycle methos are not available 
+5. Data scharing bw react components
+    -Data can be shared from parent to child using "props" objeect
+6.props is a propeprty of a component .it is an object used to trasfer data from parent to child component,parent data can be shared vio child tag attribute .to access parent data in cjhild we have props .porps use din child component function argument
+7.Condition Rendering: used based on condition renderinng  jsx elements in browser, using if-else statements(ternary operator ? :) if statement(&& truthy operator) 
+8. list in react : use map array method ,set key attribute to duplicate  jsx elemet in a list .add also use () instead of {} in a call back of map
+9. css styling in react:
+    diff ways to applay style
+        -Inline css: which is using style attribute to applay style to jsx element,style must be as js object
+            -syntax : style={{cssproperty :"style"}}
+        -external Css: we cannot import css file into a variable in component file
+            -import "css file path"
+        -Using css  module file : file with extensiion module.css is known as module file.In this we have to Define style in Class.  To use css file  we hae to import component file
+            -
+        important css styling ui libraries:
+            -materail ui
+10.Event handling in React : syntax : event ={function call}
+    -Binding Function without argument : sytax : syntax : event={function call} 
+    -Binding functtion with arguments : event={()=> functionName(argument)}
+    -binding Function with argument as evets={(event)=> functionName(event)}
+11.state in react used to store data of a component .when state value changes component will rerender
+12.Hooks in React: predefined methods in react is knwo as hooks. used to provide react componenet features o functional components .to use a hook in a functional component it has to call the hooks.
+    rules to call hooks in functional component
+        -Import hook in Components file
+        - use hook in component call the hook in toplevel of componenet
+        -hooks cannot be conditioanl
+    -Based on react feature there are different types of hooks availabble
+        - build in hooks
+            -useState (initial-value) hook : used to create state in functional compoennet.this hoook will return an array of 2 arguments ,first argument will the state and second argument will be a functionName used to update the state.state updating function name must start with "set".
+            -useEffect(callbackfn,dependancy):used to apply side effect to the functionl component.we can pass side effect in its argument to decide when to apply side effect s in component
+                -[state/variable/props]: side efect will applay the componnent not only at the time of loading of the  component  in dom but also whenever the value of dependancy changes.
+            -useRef(initial value): in a react hookthat lets you reference a value thats not needed for rendering. initil value is optional in useRef hook, it returns an obect with "current " key 
+        -Custom hooks: create js file to define a specific function for a speciaal task.exposrt function from file.function name must start with "use" keyword.
+13.form handling in react: there are 2 different ways to mnage a data inside a form by a component
+    -controlled components- they are components which store from data inside its own state
+    -uncontrolled components: components who acces form data using itts dom elemnets reference
+    -preventDefault() : is automatically invoked when cancelable attribute value is true ,then this function prevent its effect by setting value as false
+14. Set up path/URL for compomemt in react : using package "react-router-dom"
+    -install  react-router-dom: npmi react -router-dom
+    -steps to setup path/route/url for component
+        1.render entire react app inside the "browserRouter" Component of react-router-dom library mprovide this step insode main.jsx file
+        2.inorder to setup path for component ,make suure each compoent must be inside "routes" components of react  dom library,provide this step in app.jsx file
+        3.to setup path for compoent use route  component of react -router-dom library.all router component must be inside the routes components.Route component has attributes like path and element in order to setup path.
+    Link : tag used to  link to diff pages in a project using react-router-dom.
+        to: attribute used to give the path of pages
+15.Higher Order Components: are components whose props argument will give another component
+
+17. cors -cross orgin resources sharing, is a  secuirty mechanicsm that allows web browsers to request resources from a diffrerent domain that the one that served the orginal web page
+
+18.axios ci=onfig method
+
+19.data sharing btw components in react
+    - state lifting : data sharibg is using props, we will create  a state in common paerent of daa to be shared components .
+
+----------------------------------------------
+       JSON Server Creation
+---------------------------------------------- 
+1.create a server folder to store json file
+2.create a package.jsoon file (npm configuration file) inside server folder : use command : npm init -y
+3.install json-server package in server folder to run json file.use comman to install json-server : npm i json-server
+4. create json(db.json) file for storing json file
+5.runninng the json server : the default port is 3000 and the server can run using the comand : 
+    -3000 port :npx json-server db.json
+    -any other user defined port : npx  json-server  db.json --port port_number
+    -Route to display server: 
+        -json-server recogonise id as a primary key when added to  database objects and it provides a route for that object array to retrive documents based on id
+        home-route/students/id
+        eg: Localhost:3000/student/1
+6. Create index.js file(main file): to create json-server
+    1.import json-server
+        const jsonserver=require('json-server')
+    2.create a server usinh json-server
+        const server=jsonServer.create()
+    3.Setup a middleware
+        const middleware= jsonServer.defaults()
+    4.setup the routes
+        const route= jsonServer.router("db.json")
+    5.Install cors / import cors:
+        npm install cors
+    6. //6. implementing use
+        server.use(cors())
+        server.use(middleware)
+        server.use(route)
+    7 create a port
+        const PORT=process.env.PORT || 3000
+    8.Start Server
+        server.listen(PORT,()=>{
+            console.log("server running on port:",PORT);
+            
+        })      //npx json-server db.json
+
+
+
+----------------------------------------------
+      Redux -state management
+----------------------------------------------   
+
+
+
+    -props drilling
+        -react-redux
+        -redux-tooolkit -provider ,useDispatch,useSelector
+            -store: connfigure store()
+            -reducers:hold the state
+            -action: logic to update stte and its output automatically goto reducers
+    
+    react-redux:   npm install @reduxjs/toolkit
+    redux-toolkit:  npm install redux
+
+    1.Redux Toolkit includes these APIs:
+        -configureStore(): used to create store
+           steps
+                 -Create a folder for redux logic  in src Folder
+                 -creating redux store :const counterStore= configureStore({})
+            -to provide the store to app use povider componnent of react redux library,
+            it has  store attribute : provide store to react app(inn main.jsx)
+        createReducer(): store updated state
+        createAction(): define logic to update state,output of action automatically return to reducers
+        createSlice(): usedto co,bine actions and reducers in a single file
+            steps for  generate silce 
+    2.Hooks
+        -useSelector(state function)
+        -useDispatch()
+            action with argument
+            action without argument  
+    
+
+----------------------------------------------
+       GIT & GitHub
+----------------------------------------------   
+
+1. GIT : used to control version
+2. GIT commands: 
+    - git status: used to check status of git inside folder
+    - git init : used to create/initiate git repository in a folder
+    - git add . : used to track all untracked files to git
+    - git commit -m "message" : used to store / save tracked files to git
+    - git remote add origin url-of git-repository : to initially link github repository to git repository 
+    - git push origin master : used to push git code to github origin master
+
